@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pyr
+*.so
+*.egg-info/
+dist/
+build/
+
+# venv
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+*.tmp
+ffconcat_*.txt
+
+# User artifacts
+*.mp3
+*.mp4
+*.flac
+*.wav
+
+# Qt
+*.qmlc
+*.jsc
+
+# Local settings (if you later add)
+*.ini
